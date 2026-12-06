@@ -1,0 +1,17 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer hexagon -->
+  <path d="M24 2 L45.57 10.5 L45.57 31.5 L24 40 L2.43 31.5 L2.43 10.5 Z" stroke="#1F5EFF" stroke-width="2.5"/>
+  <!-- Inner robot face -->
+  <rect x="14" y="14" width="20" height="20" rx="4" fill="#0F172A"/>
+  <!-- Eyes -->
+  <circle cx="20" cy="20" r="2.5" fill="#1F5EFF"/>
+  <circle cx="28" cy="20" r="2.5" fill="#1F5EFF"/>
+  <!-- Antenna -->
+  <path d="M24 14 V8" stroke="#1F5EFF" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="24" cy="6" r="2" fill="#1F5EFF"/>
+  <!-- Mouth/speaker -->
+  <rect x="18" y="28" width="12" height="2" rx="1" fill="#64748B" opacity="0.5"/>
+  <!-- Side dots -->
+  <circle cx="10" cy="34" r="1.5" fill="#1F5EFF" opacity="0.6"/>
+  <circle cx="38" cy="34" r="1.5" fill="#1F5EFF" opacity="0.6"/>
+</svg>
